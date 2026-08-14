@@ -128,7 +128,7 @@ def page_cover(c):
                 SOFT_GRAY, 2.5, align="center")
     spaced_text(c, W / 2, Y(168), "calendar  ·  to-do lists  ·  goals",
                 REG, 9, SOFT_GRAY, 1.5, align="center")
-    spaced_text(c, W / 2, Y(272), "KASHVI CRAFT", BOLD, 9, INK, 3.5,
+    spaced_text(c, W / 2, Y(272), "THE BRIGHT YEAR", BOLD, 9, INK, 3.5,
                 align="center")
     spaced_text(c, W / 2, Y(279), "A4  ·  PRINT AT HOME  ·  TABLET READY",
                 REG, 6.5, SOFT_GRAY, 1.5, align="center")
@@ -382,7 +382,7 @@ def page_thanks(c):
     c.setFont(REG, 10)
     c.setFillColor(SOFT_GRAY)
     lines = [
-        "Made with love by Kashvi Craft.",
+        "Made with love, for brighter days.",
         "This journal is for personal use only — please don't resell or",
         "redistribute the files. Reprint as often as you like!",
     ]
@@ -397,7 +397,7 @@ def page_thanks(c):
 def build_journal(path):
     c = canvas.Canvas(path, pagesize=A4)
     c.setTitle("The Bright Year — Undated Printable Journal (A4)")
-    c.setAuthor("Kashvi Craft")
+    c.setAuthor("The Bright Year")
     c.setSubject("Undated journal: calendar, to-do lists, goal trackers, "
                  "dot grid")
     page_cover(c)
@@ -446,7 +446,7 @@ def guide_section(c, top, label, accent, lines, bullets=None):
 def build_guide(path):
     c = canvas.Canvas(path, pagesize=A4)
     c.setTitle("The Bright Year — User Guide")
-    c.setAuthor("Kashvi Craft")
+    c.setAuthor("The Bright Year")
 
     # ---- page 1: welcome & contents
     guide_header(c, "USER GUIDE — THE BRIGHT YEAR", CORAL)
@@ -565,7 +565,7 @@ def build_guide(path):
     ])
     guide_section(c, top + 6, "NEED HELP?", YELLOW, [
         "Reply to your Payhip receipt email and we'll get back to you.",
-        "Happy journaling!  — Kashvi Craft",
+        "Happy journaling!",
     ])
     footer(c, "USER GUIDE  ·  PAGE 4 OF 4", ORANGE)
     c.showPage()
